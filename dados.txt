@@ -3,3 +3,5 @@ Perfil Dev
 Nome: Bruna Cristiny Franco da Silva
 Curso: Engenharia de Software 
 Instituição: Universidade de Mogi das Cruzes
+
+Linguagens em estudo: Python, Java
