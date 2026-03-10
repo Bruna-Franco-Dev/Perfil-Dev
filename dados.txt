@@ -5,3 +5,6 @@ Curso: Engenharia de Software
 Instituição: Universidade de Mogi das Cruzes
 
 Linguagens em estudo: Python, Java
+
+Objetivo: Me tornar desenvolvedora Back-end
+
